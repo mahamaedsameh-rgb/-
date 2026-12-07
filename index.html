@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>King Store | كينج ستور</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&family=Cinzel:wght@600;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- الحالات: الصفحة / الهودي المكبّر / اللون / المقاس -->
+<input type="radio" name="pg" id="pg1" checked><input type="radio" name="pg" id="pg2"><input type="radio" name="pg" id="pg3">
+<input type="radio" name="h" id="h0" checked><input type="radio" name="h" id="h1"><input type="radio" name="h" id="h2"><input type="radio" name="h" id="h3"><input type="radio" name="h" id="h4">
+<input type="radio" name="c" id="c1" checked><input type="radio" name="c" id="c2"><input type="radio" name="c" id="c3"><input type="radio" name="c" id="c4">
+<input type="radio" name="s" id="sM"><input type="radio" name="s" id="sL" checked><input type="radio" name="s" id="sX"><input type="radio" name="s" id="sXX">
+
+<div class="intro">
+  <span class="crown">♛</span>
+  <h1 class="gold">KING STORE</h1>
+  <p>LUXURY STREETWEAR</p>
+</div>
+
+<header>
+  <label class="logo gold" for="pg1">KING STORE</label>
+  <nav>
+    <label for="pg1">الرئيسية</label>
+    <label for="pg2">المتجر</label>
+    <label for="pg3">تسجيل الدخول</label>
+  </nav>
+</header>
+
+<main>
+
+  <section class="home">
+    <h2 class="gold">اختر هودي الملوك</h2>
+    <p class="sub">اضغط على أي هودي لعرضه بالطول</p>
+    <div class="rail">
+      <label class="item" for="h1" style="--d:0s"><i class="hk"></i><img src="images/blue.png" alt="هودي بيبي بلو"><b>بيبي بلو</b></label>
+      <label class="item" for="h2" style="--d:.18s"><i class="hk"></i><img src="images/black.jpg" alt="هودي أسود"><b>أسود</b></label>
+      <label class="item" for="h3" style="--d:.36s"><i class="hk"></i><img src="images/white.jpg" alt="هودي أبيض"><b>أبيض</b></label>
+      <label class="item" for="h4" style="--d:.54s"><i class="hk"></i><img src="images/burgundy.jpg" alt="هودي عنابي"><b>عنابي</b></label>
+    </div>
+  </section>
+
+  <div class="zoom z1"><label class="zx" for="h0">✕</label><img src="images/blue.png" alt=""><h3 class="gold">بيبي بلو</h3><div class="acts"><label class="btn" for="pg2">تسوّق الآن</label><label class="btn o" for="h0">رجوع</label></div></div>
+  <div class="zoom z2"><label class="zx" for="h0">✕</label><img src="images/black.jpg" alt=""><h3 class="gold">أسود</h3><div class="acts"><label class="btn" for="pg2">تسوّق الآن</label><label class="btn o" for="h0">رجوع</label></div></div>
+  <div class="zoom z3"><label class="zx" for="h0">✕</label><img src="images/white.jpg" alt=""><h3 class="gold">أبيض</h3><div class="acts"><label class="btn" for="pg2">تسوّق الآن</label><label class="btn o" for="h0">رجوع</label></div></div>
+  <div class="zoom z4"><label class="zx" for="h0">✕</label><img src="images/burgundy.jpg" alt=""><h3 class="gold">عنابي</h3><div class="acts"><label class="btn" for="pg2">تسوّق الآن</label><label class="btn o" for="h0">رجوع</label></div></div>
+
+  <section class="store">
+    <div class="pic">
+      <img class="i1" src="images/blue.png" alt="هودي بيبي بلو">
+      <img class="i2" src="images/black.jpg" alt="هودي أسود">
+      <img class="i3" src="images/white.jpg" alt="هودي أبيض">
+      <img class="i4" src="images/burgundy.jpg" alt="هودي عنابي">
+    </div>
+    <div class="info">
+      <h2 class="gold" style="--i:0">هودي كينج أوفرسايز</h2>
+      <div class="price" style="--i:1">850 ج.م</div>
+      <p class="desc" style="--i:2">قطن فليس ثقيل، قصّة واسعة، وجيب كانجارو. قطعة واحدة تكفي.</p>
+      <div class="lbl" style="--i:3">اللون: <span class="n1">بيبي بلو</span><span class="n2">أسود</span><span class="n3">أبيض</span><span class="n4">عنابي</span></div>
+      <div class="sw" style="--i:4">
+        <label for="c1" style="--c:#b9d3f2"></label><label for="c2" style="--c:#141414"></label><label for="c3" style="--c:#f4f4f4"></label><label for="c4" style="--c:#7b1230"></label>
+      </div>
+      <div class="lbl" style="--i:5">المقاس</div>
+      <div class="sz" style="--i:6">
+        <label for="sM">M</label><label for="sL">L</label><label for="sX">XL</label><label for="sXX">XXL</label>
+      </div>
+      <button class="btn big" type="button" style="--i:7">أضف إلى السلة</button>
+    </div>
+  </section>
+
+  <section class="login">
+    <form class="card" onsubmit="return false">
+      <span class="crown">♛</span>
+      <h2 class="gold">تسجيل الدخول</h2>
+      <input class="f" type="email" placeholder="البريد الإلكتروني" required>
+      <input class="f" type="password" placeholder="كلمة المرور" required>
+      <button class="btn big" type="submit">دخول</button>
+      <p class="sub">ليس لديك حساب؟ <b class="gold">أنشئ حساباً</b></p>
+    </form>
+  </section>
+
+</main>
+</body>
+</html>
